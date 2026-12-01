@@ -1,3 +1,12 @@
+"""One Pack Bowl entry generator.
+
+Writes the "Garlic-Lime Noodle Bowl" recipe to entry.txt: exactly one pack
+of instant noodles, upgraded with a garlic-lime broth, chicken, veg and a
+6.5-minute egg. The recipe text is fixed in RECIPE and must stay within the
+competition limit of 1-1000 ASCII characters; the asserts below guard that
+contract before anything is written.
+"""
+
 import os
 import sys
 
